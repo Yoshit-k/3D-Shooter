@@ -1,5 +1,5 @@
-# 3D Shooter Game – Unity
-
+# Nebula-FPS(3D Shooter Game) – Unity
+https://yoshit-k.itch.io/nebula-fps
 ## About the Project
 
 This is a 3D shooter game developed using Unity and C# as part of a Game Design and Development course on Coursera.
